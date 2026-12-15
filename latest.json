@@ -1,9 +1,9 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "notes": {
-    "zh": "安装程序显示隐私说明；不再卸载旧版 Tabby。",
-    "en": "The installer shows the privacy notice and no longer uninstalls an old Tabby."
+    "zh": "改善 SFTP 覆盖上传时的原文件保护，修复文件夹漏传、目录加载卡住、SSH 重连和关闭异常、光标消失、粘贴换行及密码库反复提示问题。",
+    "en": "Improved SFTP file replacement and fixed incomplete folder uploads, stalled directory loading, SSH reconnect and shutdown errors, hidden cursors, pasted line endings and repeated vault prompts."
   },
-  "github": "https://github.com/naibabiji/wp-panel-assistant/releases/tag/v0.1.1",
+  "github": "https://github.com/naibabiji/wp-panel-assistant/releases/tag/v0.1.2",
   "website": "https://wp-panel.org/assistant/"
 }
